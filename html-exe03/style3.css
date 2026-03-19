@@ -1,0 +1,100 @@
+ body {
+            font-family: serif;
+            background-color: lightgray; /* Grey background */
+            margin: 0;
+            padding: 20px;
+            
+        }
+        
+        header h1 {
+            font-size: 100px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        nav {
+            font-size: 30px;
+            margin-bottom: 20px;
+            text-align: center;
+
+            
+        }
+
+        nav a {
+            margin: 0 40px;
+            color: blue;
+            text-decoration: underline;
+        }
+
+        /* The Intro Section with text and one image */
+        .intro-section {
+            text-align: left; }
+
+        .intro-text p {
+            
+            text-align: left;
+            padding: 5px;
+            margin-bottom: 20px;
+            font-size: 30px;
+            line-height: 1.9;
+        }
+        /*COW IMG IN THE INTRO SECTION */
+        .main-img {
+            width: 500px;
+            height: 500px;
+            object-fit: cover;
+            float: right;
+            margin-left: 25px;
+            margin-bottom: 20px;
+            border-radius: 5px; 
+        }
+        /*FLEX DISPLAY FOR VIDEO AND IMAGES*/
+        .gallery-set {
+            display: flex;
+            width: 100%;
+            gap: 0;
+            
+        }
+
+        .gallery-set video{
+            flex: 2;
+            height: auto;
+        }
+
+        .gallery-set img {
+            flex: 1;
+            height: auto;
+            width: 300px;
+            
+        }
+
+        .gallery-set2{
+            display: flex;
+        }
+
+        .gallery-set2 img:nth-child(1){
+            width: 400px;
+            height: 400px;
+        }
+
+        .gallery-set2 img:nth-child(2){
+            
+            height: 400px;
+            width: 100%;
+        }
+
+        .gallery-set3{
+            display: flex;
+        }
+
+        .gallery-set3 img:nth-child(1){
+            height: 500px;
+            width: 100%;
+            
+        }
+
+         .gallery-set3 img:nth-child(2){
+            height: 500px;
+            width: 600px;
+            
+        }

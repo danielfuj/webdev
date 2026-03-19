@@ -1,0 +1,19 @@
+  /*White background-color for the entire page*/
+  body{
+     background-color: white;
+   }
+   /*Lightgrey color for specific parts of the page*/
+   header{
+      background-color:lightgrey;
+      padding:20px;
+    }
+    
+    section p{
+      background-color:lightgrey;
+      padding:20px;
+    }
+    
+    footer p{
+      background-color:lightgrey;
+      padding:20px;
+    }
